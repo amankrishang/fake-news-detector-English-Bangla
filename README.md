@@ -65,7 +65,7 @@ With the rapid growth of digital media, misinformation has become a significant 
 Users can submit either:
 
 - 📝 A news headline
-- 🔗 A news article URL
+
 
 The application processes the submitted content, performs machine learning inference and presents a classification through an interactive React frontend.
 
@@ -134,7 +134,7 @@ The project includes datasets for both **English and Bangla**, demonstrating a m
 | 📊 **Verification Results** | Displays classification results through the web interface. |
 | 🕒 **Recent Enquiries** | Provides recent verification history in the interface. |
 | 🧩 **Modular Architecture** | Separates frontend, backend, datasets and model training. |
-| 💻 **Cross-Platform Setup** | Supports local development on Windows, Linux and macOS. |
+
 
 ---
 
@@ -148,7 +148,7 @@ The project includes datasets for both **English and Bangla**, demonstrating a m
 
 <br/>
 
-<i>Modern user interface for submitting news headlines and article URLs.</i>
+
 
 </div>
 
@@ -166,7 +166,7 @@ The project includes datasets for both **English and Bangla**, demonstrating a m
 
 ---
 
-## 🛠 Technology Stack
+### 🛠 Technology Stack
 
 <div align="center">
 
@@ -185,7 +185,7 @@ The project includes datasets for both **English and Bangla**, demonstrating a m
 | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | Interface styling |
 | ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white) | Package and dependency management |
 
-### ⚙️ Backend
+## ⚙️ Backend
 
 | Technology | Purpose |
 | :--- | :--- |
@@ -283,7 +283,7 @@ sequenceDiagram
     end
 
     B->>M: Process and classify text
-    M-->>B: Return prediction
+    M-->>B: Return PREDICTION
     B-->>F: JSON response
     F-->>U: Display classification
 ```
